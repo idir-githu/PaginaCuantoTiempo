@@ -1,0 +1,489 @@
+/* ----------------------------------- */
+/* 1. Reset y Configuración Base */
+/* ----------------------------------- */
+body {
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ecf0f1; /* Gris claro suave */
+    color: #34495e; /* Azul oscuro para texto principal */
+    line-height: 1.6;
+}
+
+
+/* 2. Encabezado y Navegación */
+
+header {
+    background-color: #2c3e50; /* Azul oscuro */
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    flex-wrap: wrap; /* Para responsividad */
+}
+
+.logo h1 {
+    font-size: 2em;
+    margin: 0;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+
+.logo h1 i {
+    margin-right: 10px;
+    color: #f39c12; /* Naranja de acento */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a i {
+    margin-right: 8px;
+    color: #95a5a6; /* Iconos un poco más claros */
+}
+
+nav ul li a:hover {
+    color: #f39c12; /* Naranja al pasar el ratón */
+}
+nav ul li a:hover i {
+    color: #f39c12; 
+}
+
+
+/* 3. Sección de Búsqueda Principal (Hero) */
+
+.hero-search {
+    background: linear-gradient(135deg, #3498db, #2980b9); /* Degradado azul */
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content h2 {
+    font-size: 2.8em;
+    margin-bottom: 20px;
+    font-weight: 800;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.main-search-form {
+    display: flex;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.main-search-form input[type="text"] {
+    padding: 18px 25px;
+    font-size: 1.15em;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    width: 100%;
+    outline: none;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.main-search-form button {
+    background-color: #e67e22; /* Naranja fuerte */
+    color: white;
+    border: none;
+    padding: 18px 30px;
+    font-size: 1.15em;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: background-color 0.3s, transform 0.2s;
+    outline: none;
+}
+
+.main-search-form button:hover {
+    background-color: #d35400; /* Naranja más oscuro */
+    transform: scale(1.02);
+}
+
+/* ----------------------------------- */
+/* 4. Barra de Filtros y Ordenación */
+/* ----------------------------------- */
+.filter-sort-bar {
+    max-width: 1300px;
+    margin: 40px auto 30px auto;
+    padding: 20px 30px;
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+}
+
+.filter-sort-bar label {
+    font-weight: 600;
+    color: #34495e;
+    margin-right: 12px;
+    font-size: 0.98em;
+}
+
+.filter-sort-bar label i {
+    color: #f39c12;
+    margin-right: 6px;
+}
+
+.filter-sort-bar select {
+    padding: 10px 18px;
+    border: 1px solid #c0c0c0;
+    border-radius: 5px;
+    font-size: 0.95em;
+    cursor: pointer;
+    background-color: #fcfcfc;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    -webkit-appearance: none; /* Eliminar estilo predeterminado en Webkit */
+    -moz-appearance: none;    /* Eliminar estilo predeterminado en Mozilla */
+    appearance: none;         /* Eliminar estilo predeterminado */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%232c3e50%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13%205.4L146.2%20202.7%2018.8%2074.8a17.6%2017.6%200%200%200-25.3%2023.2l130.4%20130c2.4%202.4%205.4%204.1%208.6%205.1l.6.6c2.8%202.8%206.3%204.3%2010.2%204.3s7.4-1.5%2010.2-4.3l.6-.6c3.2-1%206.2-2.7%208.6-5.1l130.4-130a17.6%2017.6%200%200%200-13-30.8z%22%2F%3E%3C%2Fsvg%3E'); /* Icono de flecha personalizada */
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 12px auto;
+    padding-right: 35px; /* Espacio para la flecha */
+}
+
+.filter-sort-bar select:hover,
+.filter-sort-bar select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.reset-filters-btn {
+    background-color: #e74c3c; /* Rojo para reset */
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.reset-filters-btn i {
+    margin-right: 8px;
+}
+
+.reset-filters-btn:hover {
+    background-color: #c0392b;
+    transform: scale(1.02);
+}
+
+/* ----------------------------------- */
+/* 5. Listado de Juegos (Grid) */
+/* ----------------------------------- */
+.game-listing {
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.game-listing h2 {
+    text-align: left;
+    color: #2c3e50;
+    font-size: 2.3em;
+    border-bottom: 2px solid #bdc3c7; /* Gris suave */
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Adaptable, mínimo 300px */
+    gap: 35px;
+}
+
+/* ----------------------------------- */
+/* 6. Tarjetas de Juego Individuales */
+/* ----------------------------------- */
+.game-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px; /* Altura de imagen más generosa */
+    object-fit: cover;
+    background-color: #ccc; /* Placeholder visual */
+    border-bottom: 1px solid #eee;
+}
+
+.card-content {
+    padding: 20px;
+    flex-grow: 1; /* Permite que el contenido ocupe el espacio disponible */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+    font-size: 1.6em;
+    font-weight: 600;
+}
+
+.platform-info {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.platform-info i {
+    margin-right: 8px;
+    color: #95a5a6;
+}
+
+.time-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto; /* Empuja las stats y el botón hacia abajo */
+    padding-top: 15px;
+    border-top: 1px dashed #e0e0e0;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-item h4 {
+    margin: 0;
+    font-size: 0.95em;
+    color: #555;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.stat-item h4 i {
+    color: #3498db; /* Azul para iconos de tiempo */
+    margin-right: 8px;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #e67e22; /* Naranja para los tiempos */
+}
+
+.details-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3498db; /* Azul para el botón */
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.details-btn i {
+    margin-left: 10px;
+    transition: transform 0.2s;
+}
+
+.details-btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.details-btn:hover i {
+    transform: translateX(3px);
+}
+
+/* ----------------------------------- */
+/* 7. Pie de Página */
+/* ----------------------------------- */
+footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+    font-size: 0.88em;
+    border-top: 1px solid #34495e;
+}
+
+/* ----------------------------------- */
+/* 8. Diseño Responsivo */
+/* ----------------------------------- */
+@media (max-width: 1024px) {
+    .game-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    header, .filter-sort-bar {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 20px;
+    }
+    nav ul {
+        margin-top: 15px;
+        justify-content: center;
+        width: 100%;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 2em;
+    }
+    .hero-content p {
+        font-size: 1em;
+    }
+    .main-search-form {
+        flex-direction: column;
+    }
+    .main-search-form input[type="text"],
+    .main-search-form button {
+        border-radius: 5px;
+        margin-bottom: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .filter-sort-bar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 15px;
+        margin-top: 30px;
+    }
+    .filter-group {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .filter-sort-bar select {
+        flex-grow: 1;
+    }
+
+    .game-listing h2 {
+        font-size: 1.8em;
+        text-align: center;
+    }
+    .game-grid {
+        grid-template-columns: 1fr; /* Una columna para móviles */
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 1.6em;
+    }
+    nav ul li {
+        margin: 0 5px;
+    }
+    nav ul li a {
+        font-size: 0.9em;
+        padding: 8px 5px;
+    }
+    .hero-search {
+        padding: 50px 15px;
+    }
+    .hero-content h2 {
+        font-size: 1.6em;
+    }
+    .hero-content p {
+        font-size: 0.9em;
+    }
+    .main-search-form input[type="text"],
+    .main-search-form button {
+        padding: 15px 15px;
+        font-size: 1em;
+    }
+    .filter-sort-bar label {
+        font-size: 0.9em;
+        margin-right: 5px;
+    }
+    .filter-sort-bar select {
+        font-size: 0.85em;
+        padding: 8px 10px;
+    }
+    .reset-filters-btn {
+        padding: 8px 12px;
+        font-size: 0.9em;
+    }
+    .game-card h3 {
+        font-size: 1.4em;
+    }
+    .stat-item h4 {
+        font-size: 0.9em;
+    }
+    .stat-item p {
+        font-size: 1em;
+    }
+    .details-btn {
+        padding: 10px 15px;
+        font-size: 0.9em;
+    }
+}

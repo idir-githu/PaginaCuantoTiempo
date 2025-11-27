@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuánto Tiempo le Dedicas a Cada Juego - HLTB Style</title>
+    <link rel="stylesheet" href="Pagina1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1><i class="fas fa-hourglass-half"></i> ¿Cuánto Tiempo?</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-gamepad"></i> Juegos</a></li>
+                <li><a href="#"><i class="fas fa-list-ul"></i> Listas</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> Comunidad</a></li>
+                <li><a href="#"><i class="fas fa-plus-circle"></i> Añadir Juego</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-search">
+            <div class="hero-content">
+                <h2>Encuentra Cuánto Tiempo Necesitas para Cada Aventura</h2>
+                <p>Miles de juegos, millones de datos. Planifica tu tiempo de juego.</p>
+                <form action="#" class="main-search-form">
+                    <input type="text" placeholder="Buscar juego, saga o plataforma..." aria-label="Buscar juegos">
+                    <button type="submit"><i class="fas fa-search"></i> Buscar</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="filter-sort-bar">
+            <div class="filter-group">
+                <label for="platform-filter"><i class="fas fa-desktop"></i> Plataforma:</label>
+                <select id="platform-filter">
+                    <option value="all">Todas</option>
+                    <option value="pc">PC</option>
+                    <option value="ps5">PS5</option>
+                    <option value="xbox">Xbox Series X/S</option>
+                    <option value="switch">Nintendo Switch</option>
+                    <option value="mobile">Móvil</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="genre-filter"><i class="fas fa-tags"></i> Género:</label>
+                <select id="genre-filter">
+                    <option value="all">Todos</option>
+                    <option value="rpg">RPG</option>
+                    <option value="shooter">Shooter</option>
+                    <option value="adventure">Aventura</option>
+                    <option value="strategy">Estrategia</option>
+                    <option value="sport">Deportes</option>
+                </select>
+            </div>
+            
+            <div class="filter-group sort-group">
+                <label for="sort-by"><i class="fas fa-sort-amount-down-alt"></i> Ordenar por:</label>
+                <select id="sort-by">
+                    <option value="popular">Popularidad</option>
+                    <option value="time-main">Tiempo (Historia)</option>
+                    <option value="release-date">Fecha Lanzamiento</option>
+                    <option value="alphabetical">Alfabético</option>
+                </select>
+            </div>
+            
+            <button class="reset-filters-btn"><i class="fas fa-redo-alt"></i> Resetear</button>
+        </section>
+
+        <section class="game-listing">
+            <h2>Juegos Destacados y sus Tiempos</h2>
+            <div class="game-grid">
+                <div class="game-card">
+                    <img src="https://store-images.s-microsoft.com/image/apps.46303.69531514236615003.534d4f71-03cb-4592-929a-b00a7de28b58.abbf704e-3676-4fb7-9f68-f4425de5df24?q=90&w=480&h=270" alt="Portada del Juego">
+                    <div class="card-content">
+                        <h3>The Witcher 3: Wild Hunt</h3>
+                        <p class="platform-info"><i class="fas fa-desktop"></i> PC, PS4, Xbox One, Switch</p>
+                        <div class="time-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-book-open"></i>
+                                <h4>Historia Principal</h4>
+                                <p><strong>50h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h4>Historia + Extras</h4>
+                                <p><strong>100h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-globe-americas"></i>
+                                <h4>Completista</h4>
+                                <p><strong>180h</strong></p>
+                            </div>
+                        </div>
+                        <a href="#" class="details-btn">Ver Detalles <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src=https://store-images.s-microsoft.com/image/apps.58752.68182501197884443.ac728a87-7bc1-4a0d-8bc6-0712072da93c.0cf58754-9802-46f8-8557-8d3ff32a627a?q=90&w=480&h=270>
+                    <div class="card-content">
+                        <h3>Red Dead Redemption 2</h3>
+                        <p class="platform-info"><i class="fab fa-playstation"></i> PS4, Xbox One, PC</p>
+                        <div class="time-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-book-open"></i>
+                                <h4>Historia Principal</h4>
+                                <p><strong>60h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h4>Historia + Extras</h4>
+                                <p><strong>150h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-globe-americas"></i>
+                                <h4>Completista</h4>
+                                <p><strong>250h</strong></p>
+                            </div>
+                        </div>
+                        <a href="#" class="details-btn">Ver Detalles <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src=https://cdn1.epicgames.com/spt-assets/ea0a24395cd641d7bbde3e5d78ad462c/hades-ii-7sgi1.png?resize=1&w=480&h=270&quality=medium>
+                    <div class="card-content">
+                        <h3>Hades</h3>
+                        <p class="platform-info"><i class="fas fa-gamepad"></i> Switch, PC, PS, Xbox</p>
+                        <div class="time-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-book-open"></i>
+                                <h4>Historia Principal</h4>
+                                <p><strong>20h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h4>Historia + Extras</h4>
+                                <p><strong>40h</strong></p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-globe-americas"></i>
+                                <h4>Completista</h4>
+                                <p><strong>80h</strong></p>
+                            </div>
+                        </div>
+                        <a href="#" class="details-btn">Ver Detalles <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ¿Cuánto Tiempo? | Datos inspirados en la comunidad gamer.</p>
+    </footer>
+
+</body>
+</html>
